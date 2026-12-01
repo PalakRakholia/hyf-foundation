@@ -1,6 +1,6 @@
 # Project Board
 
-I have created this board to keep track of my assignment tasks and progress. It includes the activities I have worked on and their current status.
+I have created this board to plan improvements and future updates for my existing personal portfolio website. It includes a list of tasks organized by priority into Now, Next and Later.
 
 Here is the public link to my board:
 
