@@ -13,17 +13,16 @@ inputElement.placeholder = "Enter your name...";
 
 btnElement.textContent = "REVEAL MY HOUSE";
 btnElement.addEventListener("click", (event) => {
-  const inputName = inputElement.value;
+  const inputName = inputElement.value.trim();
 
   const houses = ["Gryffindor", "Slytherin", "Ravenclaw", "Hufflepuff"];
   const randomHouse = houses[Math.floor(Math.random() * houses.length)];
+  tagElement.classList.add('result');
   if (inputName) {
-    tagElement.classList.add('result');
-    tagElement.innerHTML = `${inputName} belongs in ${randomHouse}!`;
+    tagElement.textContent = `${inputName} belongs in ${randomHouse}!`;
   } else {
-    tagElement.classList.add('result');
     btnElement.disabled = true;
-    tagElement.innerHTML = `${message}`;
+    tagElement.textContent = `${message}`;
   }
 
   btnElement.textContent = "Try Again!";
